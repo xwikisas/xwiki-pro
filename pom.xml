@@ -110,6 +110,13 @@
         <artifactId>dompurify</artifactId>
         <version>3.4.17</version>
       </dependency>
+      <!-- The Analytics app depends on an older Chart.js webjar than the OpenProject Integration
+        (through application-chartjs-ui). -->
+      <dependency>
+        <groupId>org.xwiki.contrib</groupId>
+        <artifactId>application-chartjs-webjar</artifactId>
+        <version>1.6.4</version>
+      </dependency>
       <dependency>
         <groupId>org.xwiki.contrib.oidc</groupId>
         <artifactId>oauth2-client</artifactId>
