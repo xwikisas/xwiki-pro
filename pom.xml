@@ -40,6 +40,37 @@
     <jira.version>11.1.9</jira.version>
     <diagram.version>2.3.0</diagram.version>
     <procommons.version>1.5.0</procommons.version>
+    <activedirectory.version>1.19.0</activedirectory.version>
+    <admintools.version>1.4.3</admintools.version>
+    <analytics.version>1.3.3</analytics.version>
+    <antivirus.version>1.7.3</antivirus.version>
+    <collabora.version>1.8.4</collabora.version>
+    <ideas.version>1.18.2</ideas.version>
+    <filemanager.version>2.9.4</filemanager.version>
+    <flashmessages.version>1.11.0</flashmessages.version>
+    <forum.version>2.11.6</forum.version>
+    <googleapps.version>3.3.2</googleapps.version>
+    <meeting.version>1.16.3</meeting.version>
+    <moccacalendar.version>2.22.0</moccacalendar.version>
+    <office365.version>1.13.4</office365.version>
+    <azureoauth.version>2.3</azureoauth.version>
+    <onlyoffice.version>2.6.6</onlyoffice.version>
+    <pdfviewer.version>2.8.0</pdfviewer.version>
+    <task.version>3.12.1</task.version>
+    <xpoll.version>2.5.4</xpoll.version>
+    <promacros.version>1.33.1</promacros.version>
+    <urlshortener.version>1.5.1</urlshortener.version>
+    <openproject.version>1.5.1</openproject.version>
+    <jirapro.version>1.0.3</jirapro.version>
+    <blog.version>9.15.16</blog.version>
+    <cookieconsent.version>2.0</cookieconsent.version>
+    <faq.version>8.4.1</faq.version>
+    <relations.version>3.1.6</relations.version>
+    <reportgenerator.version>1.0.1</reportgenerator.version>
+    <jwplayer.version>2.2.2</jwplayer.version>
+    <mapmacro.version>2.1.10</mapmacro.version>
+    <recaptcha.version>1.0</recaptcha.version>
+    <latex.version>1.26.2</latex.version>
     <!--  Needed for Latex dependency.  -->
     <dockerJava.version>3.3.6</dockerJava.version>
     <!-- We don't have any JAR modules at the moment. -->
