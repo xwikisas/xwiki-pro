@@ -35,7 +35,7 @@
   <description>Extend your wiki with a full set of productivity and business-oriented applications. Benefit from expert technical support for the whole wiki. Try it free.</description>
   <properties>
     <licensing.version>1.33.1</licensing.version>
-    <macrofullcalendar.version>2.5.5</macrofullcalendar.version>
+    <macrofullcalendar.version>2.5.6</macrofullcalendar.version>
     <oidc.version>2.31.0</oidc.version>
     <jira.version>11.1.9</jira.version>
     <diagram.version>2.3.0</diagram.version>
